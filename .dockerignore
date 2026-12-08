@@ -1,0 +1,26 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.git
+.gitignore
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+logs/
+.vscode/
+.idea/
+.pytest_cache/
+
+# Not needed at runtime
+test/
+bars/
+Dockerfile
+.dockerignore
+tests/
+mlruns/
+mlflow.db
+models/
+feature_store/
+
